@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Heading -->
+
+        <!-- Total Count -->
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="388dp"
+            android:layout_height="87dp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="Water Tracker"
+            android:textColor="#0D47A1"
+            android:textSize="40sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="376dp"
+            android:layout_height="150dp"
+            android:background="@drawable/water"
+            android:gravity="center"
+            android:text="Drink water, Stay hydrated"
+            android:textSize="18sp"
+            android:textStyle="bold|italic" />
+
+        <TextView
+            android:id="@+id/waterCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:text="0"
+            android:textColor="#1565C0"
+            android:textSize="80sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"
+            android:text="Total Glasses"
+            android:textColor="#555"
+            android:textSize="20sp" />
+
+
+        <!-- Small Glass -->
+        <Button
+            android:id="@+id/smallGlass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#1976D2"
+            android:text="Add Small Glass (+1)"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp" />
+
+        <!-- Regular Glass -->
+        <Button
+            android:id="@+id/regularGlass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#1565C0"
+            android:text="Add Regular Glass (+2)"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp" />
+
+        <!-- Large Glass -->
+        <Button
+            android:id="@+id/largeGlass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#0D47A1"
+            android:text="Add Large Glass (+3)"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp" />
+
+        <!-- Bottle -->
+        <Button
+            android:id="@+id/bottle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#0B3C91"
+            android:text="Add Bottle (+5)"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp" />
+
+    </LinearLayout>
+</ScrollView>
